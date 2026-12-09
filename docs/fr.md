@@ -11,7 +11,7 @@ partagée par un serveur TCP…).
 > vérifiée seulement contre un bus simulé. Faites vos premiers essais en
 > présence et signalez ce qui ne va pas.
 >
-> Intégration non officielle, sans lien avec Velbus.
+> Velbus et son logo sont des marques de Velbus NV. Cette intégration est non officielle, sans lien avec Velbus NV ni approuvée par Velbus NV.
 
 ## Ce qu'il faut
 

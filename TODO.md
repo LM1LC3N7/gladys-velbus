@@ -164,6 +164,7 @@ up to date at the end of every milestone.
   Gladys). DALI and unknown types are listed in the connection status.
 - **Not checked**: Docker is not installed on this PC, so no image build and
   no end-to-end test in a container; never run against a real installation.
+- Official logo (rule of Louis 2026-12-05): forbidden, no logo. https://www.velbus.eu/disclaimer: "Complete or partial reproduction in whatever form of ... registered trademarks, logos, illustrations and databases is strictly prohibited" and express written permission required from the Velleman Group. Trademark owner: Velbus NV (copyright line of the footer of https://www.velbus.eu; the disclaimer also names the Velleman Group as owner of the site content).
 
 ## Decisions after the review (2026-10-18)
 

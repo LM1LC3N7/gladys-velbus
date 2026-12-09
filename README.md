@@ -5,8 +5,9 @@ External integration for [Gladys Assistant](https://gladysassistant.com):
 network gateway: a **Signum** (TLS, with its password) or a **TCP gateway**.
 USB directly on Gladys is not supported.
 
-> **Never tested with a real installation.** Unofficial, not affiliated with
-> Velbus.
+> **Never tested with a real installation.**
+>
+> Velbus and its logo are trademarks of Velbus NV. This integration is unofficial and is not affiliated with Velbus NV, nor endorsed or sponsored by it.
 
 - Bus scan: every module at addresses 1 to 254, with the channel names set in
   VelbusLink.

@@ -11,7 +11,7 @@ interface shared by a TCP server...).
 > against a simulated bus only. Try it first while at home and report what
 > goes wrong.
 >
-> Unofficial integration, not affiliated with Velbus.
+> Velbus and its logo are trademarks of Velbus NV. This integration is unofficial and is not affiliated with Velbus NV, nor endorsed or sponsored by it.
 
 ## What you need
 

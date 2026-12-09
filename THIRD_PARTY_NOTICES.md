@@ -112,3 +112,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Trademarks
+
+Velbus and its logo are trademarks of Velbus NV. This integration is unofficial and is not affiliated with Velbus NV, nor endorsed or sponsored by it.
